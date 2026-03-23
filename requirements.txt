@@ -1,0 +1,7 @@
+flask
+torch
+numpy
+librosa
+soundfile
+scikit-learn
+werkzeug
